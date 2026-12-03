@@ -40,7 +40,7 @@ You will also need a soldering iron, an Arduino Uno, wire cutters, and a PC with
 
 8. **Install the Arduino IDE.** Download and install the [Arduino IDE software](https://www.arduino.cc/en/software).
 
-9. **Download the 2114 memory test source code.** Go to the [2114MemTest repository](https://github.com/cpyne/2114MemTest), select **Code > Download ZIP**, then extract the ZIP file and save `Test2114.ino`.
+9. **Download the 2114 memory test source code.** Go to the [2114 Memory Tester repository](https://github.com/bsgelectronics/2114-Memory-Tester), select **Code > Download ZIP**, then extract the ZIP file and save `Test2114.ino`.
 
 10. **Connect your Arduino Uno to your computer via USB.**
 
