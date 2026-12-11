@@ -8,7 +8,7 @@ meta-description: "Build an ESP32-powered LED map that displays live MBTA subway
 
 # Boston MBTA Live Subway Tracker with ESP32
 
-This DIY solder project turns the Boston subway map into a live display. An ESP32 connects to Wi-Fi, downloads current vehicle data from the MBTA V3 API, and lights the LEDs for the stations where trains are stopped or currently headed.
+This DIY solder project turns the Boston subway map into a live display. An ESP32 connects to Wi-Fi, downloads current vehicle data from the MBTA API, and lights the LEDs for the stations where trains are stopped or currently headed.
 
 ![Completed Boston MBTA live subway tracker]({{ site.baseurl }}/assets/images/mbta/full2.jpg)
 
@@ -16,7 +16,7 @@ This DIY solder project turns the Boston subway map into a live display. An ESP3
 
 The tracker covers the MBTA Red, Orange, Blue, Green, and Mattapan lines. Each station has separate LEDs for the two directions of travel, making it possible to see activity across the system.
 
-Three HT16K33 LED-driver chips control the large number of LEDs over a shared I2C connection. These 3 chips are surface mount and come pre mounted on the PCB. The ESP32 polls the MBTA vehicle feed approximately every 15 seconds, matches each train's route, stop, and direction to the corresponding LED, and then updates the map.
+Three HT16K33 LED-driver chips control the large number of LEDs over shared I2C connections. These 3 chips are surface mount and come pre mounted on the PCB. The ESP32 polls the MBTA vehicle feed approximately every 15 seconds, matches each train's location and direction to the corresponding LED, and then updates the map.
 
 The display uses two LED states:
 
@@ -29,7 +29,7 @@ A status LED shows whether the ESP32 is connected to Wi-Fi. The test button can 
 
 ## Can I build this?
 
-This kit requires soldering of 280+ LEDs, 100+ resistors, and many other components.  If you've build solder kits before and are ready for a mega-size kit, this one is for you!. If you have never soldered before, you'll probably want to start with a simpler kit first. 
+This kit requires soldering of 280+ LEDs, 100+ resistors, and many other components.  If you've built solder kits before and are ready for a mega-size kit, this one is for you! If you have never soldered before, you'll probably want to start with a simpler kit first.
 
 This kit uses 3x HT16K33 led driver chips.  This type of chip is only available in surface mount and has been pre-soldered on to the boad.
 
@@ -47,13 +47,12 @@ This kit uses 3x HT16K33 led driver chips.  This type of chip is only available 
 
 - A soldering iron with a fine tip
 - Electronics solder
-- Flush cutters
-- Needle-nose pliers
+- Flush wire cutters
 - Computer with a USB port
 - Arduino IDE
 - Wi-Fi network credentials
 - MBTA V3 API key
-- 5v DC power adapter.
+- 5v DC power adapter.  0.3 AMP or larger recommended. 
 
 ## Prep Steps
 
@@ -88,9 +87,11 @@ This kit uses 3x HT16K33 led driver chips.  This type of chip is only available 
    
 4. ****SLOW DOWN when trimming wires!**** There are hundreds of small traces across the pcb connecting to each LED location.  Resist the temptation to move quickly when clipping wires as it is very easy to nick a trace with your cutters.  Go slow and make sure you don't scratch the PCB surface.
 
-5. **Only connect 1 power supply and ensure correct polarity.** The kit can be run via USB to the esp32, but the power draw is close to the limit of what the esp32 board can deliver.  For this reason, it is not recommended to run the board full time via USB.  The board can be run via a 5v AC/DC wall adapter either via barrel jack or wires into screw terminals.  Only connect one option at a time! You are responsible to make sure you have positive connected to positive and negative to negative!   If you need an adapter, I recommend this one from Amazon.
+5. **Only connect 1 power supply and ensure correct polarity.** The kit can be run via USB to the esp32, but the power draw is close to the limit of what the esp32 board can deliver.  For this reason, it is not recommended to run the board full time via USB.  The board can be run via a 5v AC/DC wall adapter either via barrel jack or wires into screw terminals.  Only connect one option at a time! You are responsible to make sure you have positive connected to positive and negative to negative! Look for one with a 5.5mm*2.5mm barrel jack. If you need an adapter, I recommend this one from Amazon.
+
+[5v Power Supply Amazon](https://www.amazon.com/JOVNO-100-240V-Converter-Transformer-5-5x2-5mm/dp/B08Q38QMFD/ref=sr_1_9)
    
-6. **Run the LED test.** Briefly press the test button to cycle through direction 0, direction 1, and all LEDs. Check for LEDs that do not light or appear in the wrong direction.  If you do have a dead led, it may be in backwards.  Look closely inside the plastic and compare the internal orientation with other working leds.
+7. **Run the LED test.** Briefly press the test button to cycle through direction 0, direction 1, and all LEDs. Check for LEDs that do not light or appear in the wrong direction.  If you do have a dead led, it may be in backwards.  Look closely inside the plastic and compare the internal orientation with other working leds.
 
 ## Using the Tracker
 
@@ -116,10 +117,10 @@ Look for a common unsoldered pin, solder bridge, or damaged trace. If an entire 
 Confirm the network name and password in the sketch. The ESP32 must be able to reach a 2.4 GHz Wi-Fi network with internet access.
 
 
-## Buy the Kit
+## Buy the Kit here at BSG or at ebay
 
-- [BSG](https://bsgelectronics.com/boston-mbta-subway-system-live-led-tracker-red-blue-green-orange-diy-solder-kit/)
-- [eBay](https://www.ebay.com/itm/168803840246)
+- [MBTA Subway Kit at BSG](https://bsgelectronics.com/boston-mbta-subway-system-live-led-tracker-red-blue-green-orange-diy-solder-kit/)
+- [MBTA Subway Kit at Ebay](https://www.ebay.com/itm/168803840246)
 
 
 
