@@ -2,7 +2,7 @@
 title: TTL / CMOS IC Tester
 date: 2026-12-23
 description: Assembly and use
-published: false
+published: true
 ---
 
 ## How it works
