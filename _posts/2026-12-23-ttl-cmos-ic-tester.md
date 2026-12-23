@@ -2,13 +2,14 @@
 title: TTL / CMOS IC Tester
 date: 2026-12-23
 description: Assembly and use
+published: false
 ---
 
 ## How it works
 
 [https://www.youtube.com/embed/VIDEO_ID](https://www.youtube.com/embed/VIDEO_ID)
 
-The IC Tester is an Arduino Mega shield that tests 74xx and 4000 series logic chips. It applies test patterns through a 24-pin ZIF socket and compares the outputs with a built-in list of 198 chips. Use Auto Detect to identify an unmarked chip, or pick a part number and test it.
+This IC Tester kit is an Arduino Mega shield which tests 74xx and 4000 series logic chips. It applies test patterns through a 24-pin ZIF socket and compares the outputs with a built-in list of 198 chips. Use Auto Detect to identify an unmarked chip, or pick a part number and test it.
 
 ## What's Included
 
@@ -22,7 +23,7 @@ The IC Tester is an Arduino Mega shield that tests 74xx and 4000 series logic ch
 - 3 LEDs: green, red, yellow
 - 3 330 Ω resistors
 - 1 0.1 µF capacitor (marked 104)
-- Pin headers
+- 3 Pin header strips
 
 ## Assembly Instructions
 
@@ -68,31 +69,21 @@ You will also need an Arduino Mega, soldering supplies, wire cutters, and a PC w
 
 17. **Test the build.** The display should show IC TESTER and the chip count. Open **Wiring test** and run **LED test** and **Inputs monitor** to check the LEDs, knob, and buttons. Hold Back to leave the monitor.
 
-### If something doesn't work
-
-- **Display stays blank and the red LED blinks.** The Mega can't find the display. Check the solder joints and the pin order. Some displays use address 0x3D. Change `OLED_ADDR` near the top of the sketch and upload again.
-- **The knob turns the wrong way.** Change `ENC_REVERSE` near the top of the sketch.
-- **One click skips two entries.** Change `ENC_TRANSITIONS_PER_DETENT` from 4 to 2.
-
 ## Using the IC Tester
 
 1. Power the Arduino from USB. The menu appears.
 
 2. Insert one chip with the ZIF lever up. Put the chip at the top of the socket with pin 1 in the upper left, next to the notch. Smaller chips leave the lower rows empty. Lower the lever.
 
-3. **Auto detect chip** identifies a chip. Choose the pin count (14, 16, 20, or 24), then follow the prompt to start the search. The matches are listed. Turn the knob to scroll.
+3. **Auto detect chip** identifies a chip. Choose the pin count (14, 16, 20, or 24), then follow the prompt to start the search. Note that multiple possible matches may be discovered.
 
-4. **Pick chip manually** tests a chip you choose. Turn the knob to scroll the list, press to select, insert the chip, and press again to test. Spin the knob fast to skip ahead.
+4. **Pick chip manually** tests a chip you choose. Turn the knob to scroll the list, press to select, insert the chip, and press again to test.
 
 5. **Green LED = pass, red LED = fail, yellow LED = testing.** The screen shows PASS or FAIL. A fail shows which test vector failed. Press the knob to test again, or Back to return.
 
-6. Press Back to return to the previous screen. Press Reset to restart the tester.
+Insert and remove chips only while a menu is showing, never during a test.
 
-Insert and remove chips only while a menu is showing, never during a test. Test one chip at a time.
-
-The tester checks logic function only. It can't tell a 74LS chip from a 74HC chip, and chips with the same function can match together. A 7420, 7440, and 7413 are all dual 4-input NAND gates, so read the markings on the chip. The chips are powered from the Mega's I/O pins, so use it for logic chips, not for parts that drive heavy loads.
-
-The full chip list is in the sketch, near the top.
+The tester checks logic function only. It can't tell a 74LS chip from a 74HC chip.  Chips with the similar functions will come up as possible duplicate matches. 
 
 ## Schematic
 
