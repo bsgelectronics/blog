@@ -86,7 +86,7 @@ The tester checks logic function only. It can't tell a 74LS chip from a 74HC chi
 
 ## Schematic
 
-![IC Tester schematic](/assets/images/tester/schematic.png)
+![IC Tester schematic](/assets/images/tester/schematic.jpg)
 
 ## Parts List
 
