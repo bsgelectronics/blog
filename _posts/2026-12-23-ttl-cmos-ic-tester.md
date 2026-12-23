@@ -35,37 +35,37 @@ You will also need an Arduino Mega, soldering supplies, wire cutters, and a PC w
 
 2. **Insert the LEDs.** D7 is green, D8 is red, and D9 is yellow. LEDs must be inserted in the correct orientation — the longer leg should go in the hole on the opposite side of the flat mark on the board.
 
-   ![LED long leg vs. short leg orientation](/assets/images/6116/longshort.jpg)![Flat mark orientation on the board](/assets/images/6116/flat.jpg)
+   ![LED long leg vs. short leg orientation](/assets/images/tester/legs.jpg)
 
-3. **Insert the buttons, encoder, and ZIF socket.** SW1 is Back, SW2 is Reset, and SW3 is the rotary encoder. Match the notch on the ZIF socket to the notch marked on the board. Pin 1 is at the upper left.
+4. **Insert the buttons, encoder, and ZIF socket.** SW1 is Back, SW2 is Reset, and SW3 is the rotary encoder. Match the notch on the ZIF socket to the notch marked on the board. Pin 1 is at the upper left.
 
-4. **Flip the board over and solder in the components.** Ensure that extra solder does not connect any pins. Trim the extra wire length off the LED legs.
+5. **Flip the board over and solder in the components.** Ensure that extra solder does not connect any pins. Trim the extra wire length off the LED legs.
 
-5. **Solder the OLED display.** The pins on the display (GND, VCC, SCL, SDA) must match the labels on the board.
+6. **Solder the OLED display.** The pins on the display (GND, VCC, SCL, SDA) must match the labels on the board.
 
-6. **Prepare the riser pins.** Cut the pins to fit into the series of holes on the edges of the board. Extra pins can be saved or discarded.
+7. **Prepare the riser pins.** Cut the pins to fit into the series of holes on the edges of the board. Extra pins can be saved or discarded.
 
-7. **Insert the pin sets** as shown.
+8. **Insert the pin sets** as shown.
 
    ![Pin sets inserted into the board](/assets/images/tester/underside.jpg)
 
-8. **Solder the pins from the top of the board**, then install the completed shield on your Arduino Mega.
+9. **Solder the pins from the top of the board**, then install the completed shield on your Arduino Mega.
 
-9. **Install the Arduino IDE.** Download and install the [Arduino IDE software](https://www.arduino.cc/en/software).
+10. **Install the Arduino IDE.** Download and install the [Arduino IDE software](https://www.arduino.cc/en/software).
 
-10. **Install the display library.** Select **Sketch > Include Library > Manage Libraries**, search for **Adafruit SSD1306**, and click **Install**. Click **Install all** when it asks about dependencies.
+11. **Install the display library.** Select **Sketch > Include Library > Manage Libraries**, search for **Adafruit SSD1306**, and click **Install**. Click **Install all** when it asks about dependencies.
 
-11. **Download the IC Tester source code.** Go to the [IC Tester repository](REPO_URL), select **Code > Download ZIP**, then extract the ZIP file and save `ic_tester_mega.ino`.
+12. **Download the IC Tester source code.** Go to the [IC Tester repository](REPO_URL), select **Code > Download ZIP**, then extract the ZIP file and save `ic_tester_mega.ino`.
 
-12. **Connect your Arduino Mega to your computer via USB.**
+13. **Connect your Arduino Mega to your computer via USB.**
 
-13. **Configure the Arduino IDE.** Launch the IDE and make sure **Arduino Mega** and your correct COM port are both selected under the **Tools** menu.
+14. **Configure the Arduino IDE.** Launch the IDE and make sure **Arduino Mega** and your correct COM port are both selected under the **Tools** menu.
 
-14. **Open the sketch.** Select **File > Open**, then select the `ic_tester_mega.ino` file you downloaded in step 12. Click **OK** if the IDE asks to move it into a folder.
+15. **Open the sketch.** Select **File > Open**, then select the `ic_tester_mega.ino` file you downloaded in step 12. Click **OK** if the IDE asks to move it into a folder.
 
-15. **Upload the sketch.** Select **Sketch > Upload** to load the code onto your Arduino.
+16. **Upload the sketch.** Select **Sketch > Upload** to load the code onto your Arduino.
 
-16. **Test the build.** The display should show IC TESTER and the chip count. Open **Wiring test** and run **LED test** and **Inputs monitor** to check the LEDs, knob, and buttons. Hold Back to leave the monitor.
+17. **Test the build.** The display should show IC TESTER and the chip count. Open **Wiring test** and run **LED test** and **Inputs monitor** to check the LEDs, knob, and buttons. Hold Back to leave the monitor.
 
 ## Using the IC Tester
 
