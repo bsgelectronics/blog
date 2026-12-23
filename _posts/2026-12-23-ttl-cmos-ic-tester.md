@@ -90,7 +90,7 @@ The tester checks logic function only. It can't tell a 74LS chip from a 74HC chi
 
 ## Parts List
 
-- [Download BOM (XLSX)](/assets/images/ictester/BOM_ICTester.xlsx)
+- [Download BOM (XLSX)](/assets/images/tester/tester.xlsx)
 - [IC Tester source code](https://github.com/bsgelectronics/ttl-cmos-ic-tester)
 
 ## Buy the Kit
