@@ -55,7 +55,7 @@ You will also need an Arduino Mega, soldering supplies, wire cutters, and a PC w
 
 11. **Install the display library.** Select **Sketch > Include Library > Manage Libraries**, search for **Adafruit SSD1306**, and click **Install**. Click **Install all** when it asks about dependencies.
 
-12. **Download the IC Tester source code.** Go to the [IC Tester repository](REPO_URL), select **Code > Download ZIP**, then extract the ZIP file and save `ic_tester_mega.ino`.
+12. **Download the IC Tester source code.** Go to the [IC Tester repository](https://github.com/bsgelectronics/ttl-cmos-ic-tester), select **Code > Download ZIP**, then extract the ZIP file and save `ic_tester_mega.ino`.
 
 13. **Connect your Arduino Mega to your computer via USB.**
 
@@ -90,7 +90,7 @@ The tester checks logic function only. It can't tell a 74LS chip from a 74HC chi
 ## Parts List
 
 - [Download BOM (XLSX)](/assets/images/ictester/BOM_ICTester.xlsx)
-- [IC Tester source code](REPO_URL)
+- [IC Tester source code](https://github.com/bsgelectronics/ttl-cmos-ic-tester)
 
 ## Buy the Kit
 
