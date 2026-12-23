@@ -7,13 +7,15 @@ published: true
 
 ## How it works
 
-[https://www.youtube.com/embed/VIDEO_ID](https://www.youtube.com/embed/VIDEO_ID)
+[https://www.youtube.com/embed/4PrlfrTfCek](https://www.youtube.com/embed/4PrlfrTfCek)
 
 This IC Tester kit is an Arduino Mega shield which tests 74xx and 4000 series logic chips. It applies test patterns through a 24-pin ZIF socket and compares the outputs with a built-in list of 198 chips. Use Auto Detect to identify an unmarked chip, or pick a part number and test it.
 
 ## What's Included
 
-![IC Tester kit contents](/assets/images/ictester/kit.jpg)
+![Board with components inserted](/assets/images/tester/main.jpg)
+
+![IC Tester kit contents](/assets/images/tester/parts.jpg)
 
 - IC Tester PCB
 - 24-pin ZIF socket
@@ -37,37 +39,33 @@ You will also need an Arduino Mega, soldering supplies, wire cutters, and a PC w
 
 3. **Insert the buttons, encoder, and ZIF socket.** SW1 is Back, SW2 is Reset, and SW3 is the rotary encoder. Match the notch on the ZIF socket to the notch marked on the board. Pin 1 is at the upper left.
 
-4. **Check your work.** The board should look like this with the components inserted.
+4. **Flip the board over and solder in the components.** Ensure that extra solder does not connect any pins. Trim the extra wire length off the LED legs.
 
-   ![Board with components inserted](/assets/images/ictester/inserted.jpg)
+5. **Solder the OLED display.** The pins on the display (GND, VCC, SCL, SDA) must match the labels on the board.
 
-5. **Flip the board over and solder in the components.** Ensure that extra solder does not connect any pins, especially on the ZIF socket. Trim the extra wire length off the LED legs.
+6. **Prepare the riser pins.** Cut the pins to fit into the series of holes on the edges of the board. Extra pins can be saved or discarded.
 
-6. **Solder the OLED display.** The pins on the display (GND, VCC, SCL, SDA) must match the labels on the board.
+7. **Insert the pin sets** as shown.
 
-7. **Prepare the riser pins.** Cut the pins to fit into the series of holes on the edges of the board. Extra pins can be saved or discarded.
+   ![Pin sets inserted into the board](/assets/images/tester/underside.jpg)
 
-8. **Insert the pin sets** as shown.
+8. **Solder the pins from the top of the board**, then install the completed shield on your Arduino Mega.
 
-   ![Pin sets inserted into the board](/assets/images/ictester/pins.jpg)
+9. **Install the Arduino IDE.** Download and install the [Arduino IDE software](https://www.arduino.cc/en/software).
 
-9. **Solder the pins from the top of the board**, then install the completed shield on your Arduino Mega.
+10. **Install the display library.** Select **Sketch > Include Library > Manage Libraries**, search for **Adafruit SSD1306**, and click **Install**. Click **Install all** when it asks about dependencies.
 
-10. **Install the Arduino IDE.** Download and install the [Arduino IDE software](https://www.arduino.cc/en/software).
+11. **Download the IC Tester source code.** Go to the [IC Tester repository](REPO_URL), select **Code > Download ZIP**, then extract the ZIP file and save `ic_tester_mega.ino`.
 
-11. **Install the display library.** Select **Sketch > Include Library > Manage Libraries**, search for **Adafruit SSD1306**, and click **Install**. Click **Install all** when it asks about dependencies.
+12. **Connect your Arduino Mega to your computer via USB.**
 
-12. **Download the IC Tester source code.** Go to the [IC Tester repository](REPO_URL), select **Code > Download ZIP**, then extract the ZIP file and save `ic_tester_mega.ino`.
+13. **Configure the Arduino IDE.** Launch the IDE and make sure **Arduino Mega** and your correct COM port are both selected under the **Tools** menu.
 
-13. **Connect your Arduino Mega to your computer via USB.**
+14. **Open the sketch.** Select **File > Open**, then select the `ic_tester_mega.ino` file you downloaded in step 12. Click **OK** if the IDE asks to move it into a folder.
 
-14. **Configure the Arduino IDE.** Launch the IDE and make sure **Arduino Mega** and your correct COM port are both selected under the **Tools** menu.
+15. **Upload the sketch.** Select **Sketch > Upload** to load the code onto your Arduino.
 
-15. **Open the sketch.** Select **File > Open**, then select the `ic_tester_mega.ino` file you downloaded in step 12. Click **OK** if the IDE asks to move it into a folder.
-
-16. **Upload the sketch.** Select **Sketch > Upload** to load the code onto your Arduino.
-
-17. **Test the build.** The display should show IC TESTER and the chip count. Open **Wiring test** and run **LED test** and **Inputs monitor** to check the LEDs, knob, and buttons. Hold Back to leave the monitor.
+16. **Test the build.** The display should show IC TESTER and the chip count. Open **Wiring test** and run **LED test** and **Inputs monitor** to check the LEDs, knob, and buttons. Hold Back to leave the monitor.
 
 ## Using the IC Tester
 
@@ -96,11 +94,5 @@ The tester checks logic function only. It can't tell a 74LS chip from a 74HC chi
 
 ## Buy the Kit
 
-- [BSG Electronics](https://bsgelectronics.com/PRODUCT_PAGE)
-- [eBay](https://www.ebay.com/itm/ITEM_ID)
-
-## BSG Electronics Blog
-
-- BSG Electronics Blog
-
-Technical articles and build notes
+- [Buy at BSG Electronics](https://bsgelectronics.com/ttl-cmos-component-tester-kit-for-arduino-mega-2560/)
+- [Buy at eBay](https://www.ebay.com/itm/168944869087)
