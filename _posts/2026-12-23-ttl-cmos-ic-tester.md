@@ -5,9 +5,11 @@ description: Assembly and use
 published: true
 ---
 
-## How it works
+## Overview and Usage Instructions
 
-[https://www.youtube.com/embed/4PrlfrTfCek](https://www.youtube.com/embed/4PrlfrTfCek)
+<iframe width="560" height="315" src="https://www.youtube.com/embed/4PrlfrTfCek" title="Binary Clock Kit overview and setup" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+## How it works
 
 This IC Tester kit is an Arduino Mega shield which tests 74xx and 4000 series logic chips. It applies test patterns through a 24-pin ZIF socket and compares the outputs with a built-in list of 198 chips. Use Auto Detect to identify an unmarked chip, or pick a part number and test it.
 ![Board with components inserted](/assets/images/tester/main.jpg)
