@@ -10,10 +10,9 @@ published: true
 [https://www.youtube.com/embed/4PrlfrTfCek](https://www.youtube.com/embed/4PrlfrTfCek)
 
 This IC Tester kit is an Arduino Mega shield which tests 74xx and 4000 series logic chips. It applies test patterns through a 24-pin ZIF socket and compares the outputs with a built-in list of 198 chips. Use Auto Detect to identify an unmarked chip, or pick a part number and test it.
+![Board with components inserted](/assets/images/tester/main.jpg)
 
 ## What's Included
-
-![Board with components inserted](/assets/images/tester/main.jpg)
 
 ![IC Tester kit contents](/assets/images/tester/parts.jpg)
 
